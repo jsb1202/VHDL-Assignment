@@ -60,8 +60,9 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="a"/>
     </comp>
-    <comp lib="0" loc="(630,410)" name="Pin">
+    <comp lib="0" loc="(610,410)" name="Pin">
       <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
       <a name="label" val="y"/>
       <a name="output" val="true"/>
     </comp>
@@ -70,7 +71,6 @@
       <a name="label" val="u1"/>
     </comp>
     <wire from="(340,410)" to="(360,410)"/>
-    <wire from="(570,410)" to="(580,410)"/>
     <wire from="(580,410)" to="(610,410)"/>
   </circuit>
   <vhdl name="not_gate">library ieee;
